@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Credenciais e arquivos sensíveis
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+
+# Arquivos temporários
+*.tmp
+*.swp
