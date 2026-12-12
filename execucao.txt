@@ -1,0 +1,7 @@
+FTP | sem_controles | 6 | 5 | 0 | 0 | 1
+FTP | com_controles | 6 | 3 | 3 | 0 | 0
+DVWA | sem_controles | 5 | 4 | 0 | 0 | 1
+DVWA | com_controles | 5 | 3 | 2 | 0 | 0
+SMB | sem_controles | 4 | 3 | 0 | 0 | 1
+SMB | com_controles | 4 | 3 | 0 | 1 | 0
+Verificações de consistência: OK
